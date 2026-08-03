@@ -1,0 +1,5 @@
+{
+  "name": "@roots-rs/mcp-auditor",
+  "version": "1.0.0",
+  "description": "Enforces pre-implementation MCP tool and component audits before writing code"
+}
