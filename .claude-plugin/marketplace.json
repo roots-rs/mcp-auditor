@@ -1,0 +1,29 @@
+{
+  "name": "mcp-auditor",
+  "owner": {
+    "name": "roots-rs",
+    "email": "doron@roots.rs"
+  },
+  "description": "Marketplace for mcp-auditor, a mandatory pre-implementation MCP tool and component audit for AI coding agents",
+  "plugins": [
+    {
+      "name": "mcp-auditor",
+      "source": "./",
+      "description": "Enforces pre-implementation MCP tool and component audits before writing code",
+      "author": {
+        "name": "roots-rs",
+        "email": "doron@roots.rs"
+      },
+      "homepage": "https://github.com/roots-rs/mcp-auditor",
+      "repository": "https://github.com/roots-rs/mcp-auditor",
+      "license": "MIT",
+      "keywords": [
+        "mcp",
+        "audit",
+        "claude-code",
+        "antigravity",
+        "cursor"
+      ]
+    }
+  ]
+}

@@ -16,6 +16,8 @@ Cargo.lock
 # Local agent scratch & runtime logs
 .claude/
 .gemini/
+.agents/
+.cursorrules
 *.log
 
 # OS metadata

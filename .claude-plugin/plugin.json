@@ -1,5 +1,9 @@
 {
-  "name": "@roots-rs/mcp-auditor",
-  "version": "1.0.0",
+  "name": "mcp-auditor",
+  "author": {
+    "name": "roots-rs",
+    "email": "doron@roots.rs"
+  },
+  "version": "1.0.1",
   "description": "Enforces pre-implementation MCP tool and component audits before writing code"
 }

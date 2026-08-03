@@ -1,6 +1,6 @@
 [package]
 name = "mcp-auditor"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2021"
 authors = ["roots-rs <https://github.com/roots-rs>"]
 description = "Multi-agent pre-implementation MCP tool and component auditor CLI"
