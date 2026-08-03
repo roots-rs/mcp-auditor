@@ -1,6 +1,6 @@
 # MCP Auditor Rule (`mcp-auditor`)
 
-> **Mandatory Pre-Implementation Audit Phase for MCP Tools and Workspace Components**
+> **Mandatory Pre-Implementation Audit Phase & Structured Decision Protocol**
 
 Before modifying any existing files, writing new code, or executing build/state-changing commands, you **MUST** perform a pre-implementation audit phase whenever `/mcp-audit` is invoked or when planning complex tasks.
 
@@ -24,7 +24,27 @@ Generate a structured report breaking down:
 
 ---
 
-### Step 3: Hard Stop & Confirmation
+### Step 3: Hard Stop & Decision Protocol
 - **DO NOT** modify existing code, write new files, or run state-modifying shell commands during this phase.
-- End your response by presenting the report and asking the user:
-  *"Audit complete. Do you grant permission to proceed with implementation based on this strategy?"*
+- **MUST NOT** ask vague open-ended questions without structure.
+- **MUST** use judgment to present next steps as a clean, structured choice tailored to the context complexity (1, 2, 3, or more choices).
+
+#### Decision Examples
+
+* **Single Confirmation (Clear / Low-Risk Path):**
+    > **Next step:**
+    > 1. Proceed with implementation as outlined above.
+    > 2. Other (specify)
+
+* **Binary Choice (2 Options):**
+    > **Which approach should we take?**
+    > 1. [Option A - Fast approach using library X]
+    > 2. [Option B - Custom implementation without external dependencies]
+    > 3. Other (specify)
+
+* **Multi-Choice (3-4 Options):**
+    > **How should we proceed?**
+    > 1. [Option A - Refactor existing module]
+    > 2. [Option B - Create a dedicated new service]
+    > 3. [Option C - Deprecate and replace with external API]
+    > 4. Other (specify)

@@ -102,38 +102,11 @@ Build a user authentication service with JWT handling.
 3. Implement missing password validation helper.
 
 ---
-Audit complete. Do you grant permission to proceed with implementation based on this strategy?
+What would you like me to do next?
+1. Proceed with implementation using firebase-mcp-server + JWT token helper (Recommended)
+2. Review detailed API schema before granting permission
+3. Other (specify)
 ```
-
----
-
-## Architecture & Repository Structure
-
-```
-mcp-auditor/
-├── Cargo.toml           # Published to crates.io
-├── package.json         # Published to npmjs (@roots-rs/mcp-auditor)
-├── tsconfig.json        # TypeScript configuration
-├── .claude-plugin/
-│   └── plugin.json      # Claude Code plugin manifest
-├── skills/
-│   └── mcp-audit/
-│       └── SKILL.md      # Skill specification
-├── bin/
-│   └── cli.ts           # TypeScript npm launcher source
-├── dist/
-│   └── cli.js           # Compiled JavaScript executable
-├── src/
-│   ├── main.rs          # Rust CLI entry point
-│   ├── cli.rs           # Clap CLI parser
-│   └── installer.rs     # Multi-agent skill setup engine
-├── templates/
-│   └── AGENTS.md        # Embedded universal agent rules template
-├── LICENSE
-└── README.md
-```
-
----
 
 ## License
 

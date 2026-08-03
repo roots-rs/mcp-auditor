@@ -49,12 +49,13 @@ Output a structured **Component & MCP Reuse Report** following this format:
 
 ---
 
-### Step 3: Enforce Hard Stop
+### Step 3: Enforce Hard Stop & Decision Protocol
 
 > [!CRITICAL]
 > **STRICT ENFORCEMENT RULES**:
-> 1. **DO NOT** modify any existing source code or configuration files.
+> 1. **DO NOT** modify any existing source code or configuration files during this phase.
 > 2. **DO NOT** create new code or resource files.
-> 3. **DO NOT** execute any state-modifying shell or build commands.
-> 4. **MUST** end the response by presenting the report and explicitly asking the user:
->    *"Audit complete. Do you grant permission to proceed with implementation based on this strategy?"*
+> 3. **DO NOT** execute state-modifying shell or build commands.
+> 4. **MUST NOT** ask vague open-ended questions without structure.
+> 5. **MUST** use judgment to present next steps as a clean, structured choice tailored to the context complexity (1, 2, 3, or more choices).
+> 6. **MUST** always end choices with an `Other (specify)` option.

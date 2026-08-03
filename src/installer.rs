@@ -73,14 +73,14 @@ fn install_antigravity(target_dir: &Path) -> Result<()> {
 
 fn install_cursor(target_dir: &Path) -> Result<()> {
     let cursor_rules_path = target_dir.join(".cursorrules");
-    let rule_snippet = "\n# MCP Auditor Rule\nUse /mcp-audit <task> or perform a mandatory pre-implementation audit of MCP tools and existing project components before writing code.\n";
 
     if cursor_rules_path.exists() {
         let mut existing = fs::read_to_string(&cursor_rules_path)?;
-        existing.push_str(rule_snippet);
+        existing.push_str("\n\n");
+        existing.push_str(AGENTS_MD);
         fs::write(&cursor_rules_path, existing)?;
     } else {
-        fs::write(&cursor_rules_path, rule_snippet)?;
+        fs::write(&cursor_rules_path, AGENTS_MD)?;
     }
 
     println!(
