@@ -1,0 +1,23 @@
+# TypeScript source files (compiled to dist/)
+bin/
+tsconfig.json
+
+# Rust Source & Build Target
+src/
+target/
+Cargo.toml
+Cargo.lock
+
+# Git & CI configuration
+.git/
+.gitignore
+.github/
+
+# Local agent scratch & runtime logs
+.claude/
+.gemini/
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
